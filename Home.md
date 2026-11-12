@@ -1,6 +1,6 @@
 # Homebridge Health Monitor Wiki
 
-Homebridge Health Monitor watches the configured Homebridge log file and exposes one HomeKit Leak Sensor when recent log anomalies indicate that Homebridge or a plugin may be unhealthy.
+Homebridge Health Monitor watches the configured Homebridge log file and exposes a HomeKit sensor (contact by default) when recent log anomalies indicate that Homebridge or a plugin may be unhealthy.
 
 The plugin is intentionally lightweight:
 
@@ -29,7 +29,7 @@ The plugin is intentionally lightweight:
 
 # Wiki Homebridge Health Monitor
 
-Homebridge Health Monitor surveille le fichier de log Homebridge configuré et expose un unique capteur HomeKit de type fuite lorsque des anomalies récentes indiquent que Homebridge ou un plugin peut être en mauvais état.
+Homebridge Health Monitor surveille le fichier de log Homebridge configuré et expose un capteur HomeKit de type contact par défaut lorsque des anomalies récentes indiquent que Homebridge ou un plugin peut être en mauvais état.
 
 Le plugin reste volontairement léger :
 
